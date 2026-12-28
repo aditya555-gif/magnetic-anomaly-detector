@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: MagneticDetector
+
+  mongodb:
+    uri: YOUR_MONGODB_URL # e.g. mongodb://localhost:27017/magneticdetector
+
+
+phyphox:
+  url: YOUR_PHYPHOX_URL # e.g. http://<phone-ip>:8080/get

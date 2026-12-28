@@ -1,11 +1,19 @@
 # Magnetic Anomaly Detector
 
-**A Spring Boot system for real-time magnetic anomaly detection, using a smartphone magnetometer as a wireless sensor and environment-specific statistical calibration.**
+<div align="center">
 
-![Java](https://img.shields.io/badge/Java-21-orange)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.1.2-brightgreen)
-![MongoDB](https://img.shields.io/badge/Database-MongoDB-47A248)
-![Maven](https://img.shields.io/badge/Build-Maven-C71A36)
+<h1>Magnetic Anomaly Detector</h1>
+
+<p>Real-time magnetic field monitoring using a smartphone sensor and Spring Boot</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21">
+  <img src="https://img.shields.io/badge/Spring_Boot_4.1.2-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot 4.1.2">
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven">
+</p>
+
+</div>
 
 ## Project Overview
 
@@ -54,7 +62,9 @@ flowchart LR
 
 The phone runs the phyphox Magnetometer experiment with remote access enabled, which makes its live measurements available to the backend over the local network.
 
-<!-- Add screenshot here: phyphox -->
+<img width="540" height="1200" alt="phyphox screenshot" src="https://github.com/user-attachments/assets/d0bd1be2-326a-4660-857b-46ca2562e08f" />
+
+
 
 ## Technology Stack
 
@@ -91,7 +101,8 @@ The application follows a layered architecture that separates request handling, 
 
 Every calibration is saved as a new document in the `calibration_profiles` collection, holding its baseline and standard deviation. Detection always uses the most recent one.
 
-<!-- Add screenshot here: MongoDB profiles -->
+<img width="1917" height="1021" alt="mongodb screenshot" src="https://github.com/user-attachments/assets/965db7b2-4d42-4d27-9017-7bec1ebf4da2" />
+
 
 ## API Documentation
 
@@ -200,6 +211,20 @@ Values from a real calibration run:
 
 With this profile, a reading of 48.84 µT is classified as normal, while a reading of 63.46 µT would be flagged as an anomaly.
 
+### Calibration output
+
+On startup, the console shows the calculated baseline and standard deviation before monitoring begins.
+
+<img width="1916" height="971" alt="calibration screenshot" src="https://github.com/user-attachments/assets/45f3f309-1df5-4665-9524-df53744e818d" />
+
+
+### Live anomaly detection
+
+During monitoring, each reading is printed with its status. When a magnet is brought near the phone, the readings rise above the limit and are reported as anomalies.
+
+<img width="1897" height="977" alt="Backend screenshot" src="https://github.com/user-attachments/assets/41222aa0-37c0-4025-a089-240cb275ac6d" />
+
+
 ### Scope of detection
 
 The method detects increases in field strength only. A disturbance that lowers the total magnitude is not flagged, and a noisy calibration produces a less sensitive boundary.
@@ -238,7 +263,7 @@ phyphox:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR-USERNAME/magnetic-anomaly-detector.git
+   git clone https://github.com/aditya555-gif/magnetic-anomaly-detector.git
    cd magnetic-anomaly-detector
    ```
 2. In phyphox, open the **Magnetometer** experiment, enable **Allow remote access** and start the measurement.

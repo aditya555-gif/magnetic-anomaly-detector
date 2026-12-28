@@ -1,4 +1,3 @@
-# Magnetic Anomaly Detector
 
 <div align="center">
 
@@ -62,7 +61,8 @@ flowchart LR
 
 The phone runs the phyphox Magnetometer experiment with remote access enabled, which makes its live measurements available to the backend over the local network.
 
-<img width="540" height="1200" alt="phyphox screenshot" src="https://github.com/user-attachments/assets/d0bd1be2-326a-4660-857b-46ca2562e08f" />
+<img width="300" height="845" alt="phyphox screenshot" src="https://github.com/user-attachments/assets/25ad583a-d38e-410d-bc07-1c0c56da648f" />
+
 
 
 
